@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #ffffff;
+  --bg-sidebar: #f6fff7;
+  --bg-surface: #ffffff;
+  --bg-input: #ffffff;
+  --accent: #009b72;
+  --accent-hover: #008260;
+  --nav-active: #d9f9ce;
+  --text-primary: #191919;
+  --text-secondary: #737373;
+  --border-color: #e8ede9;
+  --status-success: #299d68;
+  --status-warning: #d99a32;
+  --status-danger: #d95353;
+}
+
+.dark {
+  --bg-main: #151716;
+  --bg-sidebar: #1c201e;
+  --bg-surface: #1b1e1d;
+  --bg-input: #202522;
+  --accent: #36b88b;
+  --accent-hover: #2ea37b;
+  --nav-active: #263c32;
+  --text-primary: #f1f3f1;
+  --text-secondary: #a0a7a2;
+  --border-color: #303733;
+  --status-success: #43b581;
+  --status-warning: #e5ad52;
+  --status-danger: #e36b6b;
+}
+
+html,
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes floatBell {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-4px) translateX(2px);
+  }
+}
+
+.animate-cr-float {
+  animation: floatBell 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cr-float {
+    animation: none;
+  }
+}
